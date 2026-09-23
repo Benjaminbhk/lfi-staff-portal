@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FIS FS Secondary — Documents</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="icon" type="image/png" href="assets/lfi-fleur.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <div class="topbar">
+      <a class="brand" href="index.html">
+        <img class="logo" src="assets/lfi-fleur.png" alt="Lycée Français International">
+        <span class="name">FIS · French Stream Secondary</span>
+      </a>
+      <nav>
+        <a href="index.html" data-en="Home">Accueil</a>
+        <a href="documents.html" aria-current="page">Documents</a>
+        <details class="dropdown"><summary>Google Suite</summary><ul class="gsuite"></ul></details>
+      </nav>
+      <div class="tools">
+        <div class="search">
+          <input id="q" type="search" autocomplete="off" placeholder="Rechercher…" data-en-placeholder="Search…" aria-label="Rechercher">
+          <ul id="results" role="listbox" hidden></ul>
+        </div>
+        <button id="lang" class="langbtn" type="button">EN</button>
+      </div>
+    </div>
+    <div class="hero compact">
+      <div class="kicker">French Stream · Secondaire</div>
+      <h1 data-en="French Stream documents">Documents de la filière française</h1>
+      <p data-en="Frameworks, campus procedures, teaching resources and child protection policies.">Cadre, fonctionnement des campus, ressources pédagogiques et politiques de protection de l'enfance.</p>
+    </div>
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="docs-layout">
+    <div id="docs"></div>
+
+    <aside>
+      <div class="card feature">
+        <h2 data-en="Resource booklet">Livret ressources</h2>
+        <p data-en="LFI Hong Kong · French secondary 2026-2027. Everything you need in one document.">LFI Hong Kong · secondaire français 2026-2027. L'essentiel réuni dans un seul document.</p>
+        <a class="btn" href="https://docs.google.com/document/d/18Hu1ttaS-odbnSAdoO2Dd_xv4EGA7hT1eGu_obsJK34/edit" target="_blank" rel="noopener" data-en="Open the booklet">Ouvrir le livret</a>
+        <p class="updated" data-en="Updated 8 September 2026">Mis à jour le 8 septembre 2026</p>
+      </div>
+
+      <div class="card help">
+        <h2 data-en="Student wellbeing">Bien-être des élèves</h2>
+        <h3 data-en="How to refer a student for counselling support?">Orienter un élève vers un soutien psychologique</h3>
+        <p data-en="Should you be concerned about a student, or a student has confided in you and you feel they could benefit from counselling, please reach out to the HoY responsible or alternatively the VPs." style="margin:0 0 14px">Si un élève vous inquiète, ou s'il s'est confié à vous et qu'un accompagnement pourrait l'aider, contactez le HoY (responsable de niveau) concerné ou, à défaut, les VP.</p>
+        <h3 data-en="HoYs: booking calendar">HoY : calendrier de réservation</h3>
+        <a class="btn" href="https://calendar.app.google/5fXn3WGSJrPPpFme9" target="_blank" rel="noopener" data-en="Book an appointment" style="margin-top:6px">Réserver un créneau</a>
+      </div>
+    </aside>
+  </div>
+
+  <footer><img src="assets/lfi-logo.png" alt="Lycée Français International de Hong Kong — French International School"><span data-en="Mockup — French Stream Secondary">Maquette — French Stream Secondary</span></footer>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

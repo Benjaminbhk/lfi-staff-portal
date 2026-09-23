@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FIS FS Secondary — Infos</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="icon" type="image/png" href="assets/lfi-fleur.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <div class="topbar">
+      <a class="brand" href="index.html">
+        <img class="logo" src="assets/lfi-fleur.png" alt="Lycée Français International">
+        <span class="name">FIS · French Stream Secondary</span>
+      </a>
+      <nav>
+        <a href="index.html" aria-current="page" data-en="Home">Accueil</a>
+        <a href="documents.html">Documents</a>
+        <details class="dropdown"><summary>Google Suite</summary><ul class="gsuite"></ul></details>
+      </nav>
+      <div class="tools">
+        <div class="search">
+          <input id="q" type="search" autocomplete="off" placeholder="Rechercher…" data-en-placeholder="Search…" aria-label="Rechercher">
+          <ul id="results" role="listbox" hidden></ul>
+        </div>
+        <button id="lang" class="langbtn" type="button">EN</button>
+      </div>
+    </div>
+    <div class="hero">
+      <div class="kicker">French Stream · Secondaire</div>
+      <h1 data-en="Hello, have a good week!">Bonjour, bonne semaine&nbsp;!</h1>
+      <p data-en="Tools, forms and news from the Lycée Français International, all in one place.">Outils, formulaires et actualités du Lycée Français International, réunis au même endroit.</p>
+    </div>
+  </div>
+</header>
+
+<div class="wrap">
+  <section class="quick" aria-label="Accès rapides">
+    <a class="tile" style="--c:#008f76" href="https://2160011n.index-education.net/pronote/professeur.html" target="_blank" rel="noopener"><img class="ico" src="assets/pronote.png" alt=""><div><strong>Pronote</strong><span data-en="Teacher area">Espace professeur</span></div></a>
+    <a class="tile" style="--c:#a51f64" href="https://fishk.cpoms.net/" target="_blank" rel="noopener"><img class="ico" src="assets/cpoms.png" alt=""><div><strong>CPOMS</strong><span data-en="Student welfare">Suivi des élèves</span></div></a>
+    <a class="tile" style="--c:#1fb37a" href="https://www.unifrog.org/sign-in?return=%2fteacher%2fhome" target="_blank" rel="noopener"><img class="ico" src="assets/unifrog.png" alt=""><div><strong>Unifrog</strong><span data-en="Careers guidance">Orientation</span></div></a>
+    <a class="tile" style="--c:#4a7fc1" href="https://fis-hk.eduka.school/login" target="_blank" rel="noopener"><img class="ico" src="assets/eduka.png" alt=""><div><strong>Eduka</strong><span data-en="School life">Vie scolaire</span></div></a>
+    <a class="tile" style="--c:#5b3fd6" href="https://engage.fis.edu.hk/" target="_blank" rel="noopener"><img class="ico" src="assets/engage.png" alt=""><div><strong>Engage</strong><span data-en="Activities">Activités</span></div></a>
+    <a class="tile" style="--c:#d0333a" href="https://cditkohk.esidoc.fr/" target="_blank" rel="noopener"><img class="ico" src="assets/esidoc.png" alt=""><div><strong data-en="TKO library">CDI TKO</strong><span>e-sidoc</span></div></a>
+    <a class="tile" style="--c:#d0333a" href="https://cdibprhk.esidoc.fr/" target="_blank" rel="noopener"><img class="ico" src="assets/esidoc.png" alt=""><div><strong data-en="BPR library">CDI BPR</strong><span>e-sidoc</span></div></a>
+  </section>
+
+  <main>
+    <article class="card">
+      <div class="print-only"><img src="assets/lfi-logo.png" alt=""></div>
+      <div class="news-head">
+        <div class="kicker" data-en="LFI newsletter">Newsletter du LFI</div>
+        <div class="weeknav">
+          <button type="button" class="wbtn" data-step="-1" aria-label="Semaine précédente">‹</button>
+          <h2 id="week-title" aria-live="polite"></h2>
+          <button type="button" class="wbtn" data-step="1" aria-label="Semaine suivante">›</button>
+        </div>
+        <div class="news-actions">
+          <span class="updated" data-en="Updated 21 September 2026">Mis à jour le 21 septembre 2026</span>
+          <button type="button" class="printbtn" onclick="window.print()">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9V3h12v6"/><rect x="6" y="14" width="12" height="7"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/></svg>
+            <span data-en="Print">Imprimer</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="week" data-fr-label="Semaine du 21 au 25 septembre 2026" data-en-label="Week of 21 to 25 September 2026">
+        <div class="section">
+          <h3 data-en="Training and trips">Stages et voyages</h3>
+          <p class="note" data-en="<strong>21 to 24 September</strong> — CDI team training. The library is closed for 4 days on both campuses."><strong>Du 21 au 24 septembre</strong> — stage de l'équipe du CDI. Le CDI est fermé pendant 4 jours sur les deux campus.</p>
+        </div>
+
+        <div class="section">
+          <h3 data-en="General information">Informations générales</h3>
+          <ul class="events">
+            <li class="event">
+              <div class="date"><b>21</b><small data-en="Mon">lun.</small></div>
+              <div><p class="title"><span data-en="Fire drill">Exercice alerte incendie</span> <span class="tag alert">TKO</span></p><p class="meta">8h30</p></div>
+            </li>
+            <li class="event">
+              <div class="date"><b>22</b><small data-en="Tue">mar.</small></div>
+              <div><p class="title" data-en="Thailand trip meeting">Réunion voyage Thaïlande</p><p class="meta" data-en="Mr Lahlal">M. Lahlal</p></div>
+            </li>
+            <li class="event">
+              <div class="date"><b>23</b><small data-en="Wed">mer.</small></div>
+              <div><p class="title"><span data-en="Fire drill">Exercice alerte incendie</span> <span class="tag alert">BPR</span></p><p class="meta">10h00</p></div>
+            </li>
+            <li class="event">
+              <div class="date"><b>25</b><small data-en="Fri">ven.</small></div>
+              <div><p class="title"><span data-en="Early dismissal">Sortie anticipée</span> <span class="tag alert" data-en="No canteen">Pas de cantine</span></p></div>
+            </li>
+          </ul>
+        </div>
+
+        <div class="section">
+          <h3 data-en="Parent–teacher meetings">Réunions parents – professeurs</h3>
+          <table>
+            <thead><tr><th>Campus</th><th>Date</th><th data-en="Year groups">Niveaux</th></tr></thead>
+            <tbody>
+              <tr><td data-en="BPR · from 17:45">BPR · dès 17h45</td><td data-en="Monday 21 Sept">Lundi 21 sept.</td><td>6e / 5e</td></tr>
+              <tr><td data-en="BPR · from 17:45">BPR · dès 17h45</td><td data-en="Tuesday 22 Sept">Mardi 22 sept.</td><td>4e / 3e</td></tr>
+              <tr><td data-en="TKO · from 17:30">TKO · dès 17h30</td><td data-en="Wednesday 23 Sept">Mercredi 23 sept.</td><td>6e / 5e</td></tr>
+              <tr><td data-en="TKO · from 17:30">TKO · dès 17h30</td><td data-en="Thursday 24 Sept">Jeudi 24 sept.</td><td>4e / 3e</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="section">
+          <h3 data-en="Meeting the students">Rencontre des élèves</h3>
+          <p style="margin:0" data-en="Mrs Coupat is launching a campaign to meet new students in 1ère and Terminale.">Mme Coupat lance une campagne de rencontre des nouveaux élèves de 1re et de Terminale.</p>
+        </div>
+      </div>
+
+      <div class="week" data-fr-label="Semaine du 28 septembre au 2 octobre 2026" data-en-label="Week of 28 September to 2 October 2026" hidden>
+        <div class="section empty">
+          <p data-en="This week's information has not been published yet.">Les informations de cette semaine n'ont pas encore été publiées.</p>
+        </div>
+      </div>
+
+      <div class="section">
+        <h3 data-en="Management team · weekly meetings">Équipe de direction · réunions hebdomadaires</h3>
+        <div class="scroll">
+        <table class="agenda">
+          <thead><tr><th></th><th>BPR</th><th>TKO</th></tr></thead>
+          <tbody>
+            <tr><th scope="row" data-en="Monday">Lundi</th>
+              <td data-en="<b>10:45</b> Mrs Blanc-Tores in services meeting (health, IT, library, school life, maintenance)<br><b>15:00</b> Secondary FS Academic Leadership @BPR<br><b>16:00</b> Management team meeting"><b>10h45</b> Mme Blanc-Tores en réunion de services (santé, IT, CDI, vie scolaire, maintenance)<br><b>15h00</b> Secondary FS Academic Leadership @BPR<br><b>16h00</b> Équipe de direction en réunion</td>
+              <td data-en="<b>15:00</b> Mrs <span class=&quot;missing&quot;>[name]</span> at BPR<br><b>15:00</b> Secondary FS Academic Leadership @BPR<br><b>16:00</b> Mrs Coupat in leadership meeting"><b>15h00</b> Mme <span class="missing">[nom]</span> est à BPR<br><b>15h00</b> Secondary FS Academic Leadership @BPR<br><b>16h00</b> Mme Coupat en réunion de direction</td></tr>
+            <tr><th scope="row" data-en="Tuesday">Mardi</th>
+              <td data-en="<b>09:00</b> Mrs Coupat in SLT"><b>09h00</b> Mme Coupat en SLT</td>
+              <td data-en="Secretariat at TKO<br><b>10:15</b> Mrs <span class=&quot;missing&quot;>[name]</span> in TKO services meeting">Secrétariat sur TKO<br><b>10h15</b> Mme <span class="missing">[nom]</span> en réunion de services de TKO</td></tr>
+            <tr><th scope="row" data-en="Wednesday">Mercredi</th>
+              <td data-en="<b>13:00</b> FF + IS (VPs and Principals)<br><b>14:00</b> Student support team BPR"><b>13h00</b> FF + IS (VPs et Principals)<br><b>14h00</b> Cellule de veille BPR</td>
+              <td></td></tr>
+            <tr><th scope="row" data-en="Thursday">Jeudi</th>
+              <td data-en="Mrs Coupat at TKO<br><b>13:00–17:00</b> Timetable training">Mme Coupat sur TKO<br><b>13h–17h</b> Formation EDT</td>
+              <td data-en="<b>14:00</b> Student support team TKO<br>Mrs Coupat at TKO"><b>14h00</b> Cellule de veille TKO<br>Mme Coupat sur TKO</td></tr>
+            <tr><th scope="row" data-en="Friday">Vendredi</th>
+              <td data-en="Mrs Coupat off campus">Mme Coupat hors campus</td>
+              <td data-en="Mrs Coupat off campus">Mme Coupat hors campus</td></tr>
+          </tbody>
+        </table>
+        </div>
+      </div>
+    </article>
+
+    <aside>
+      <div class="card">
+        <h2 data-en="Forms">Formulaires</h2>
+        <ul class="links">
+          <li><a href="https://docs.google.com/forms/d/e/1FAIpQLSebd3MroJT1FlzVTxnEIf6JMGBgRu4UD0SF_LnB7-w1Ycx8Cw/viewform" target="_blank" rel="noopener">Absence (HR)</a></li>
+          <li><a href="https://docs.google.com/forms/d/15cQXnrPxYO-gwWauax6J9Gd79fQwun9UY_EC3N6wXDI/viewform" target="_blank" rel="noopener" data-en="Overtime declaration">Heures supplémentaires</a></li>
+          <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScT463S0sNNvhhjKwu3p6kcq3rRc0JAKPwOpMAckkysu99ZtA/viewform" target="_blank" rel="noopener" data-en="Event request">Demande d'événement</a></li>
+          <li><a href="https://docs.google.com/forms/d/e/1FAIpQLSdjnj2J-W_g9KibbV5pbFKj-Q6TcDZUp5kdGnONyH5JBl1K9w/viewform" target="_blank" rel="noopener">Maintenance</a></li>
+          <li><a href="https://drive.google.com/file/d/1-O8A7okUuSgliOtP-vkBFDLZpu9k4RW0/view" target="_blank" rel="noopener">Petty cash</a></li>
+          <li><a href="https://docs.google.com/forms/d/e/1FAIpQLSf1b2751Rc0quh5xI4J7o1VLzfCK9OHPgVaDXeBlluiwZtUWg/viewform" target="_blank" rel="noopener" data-en="Purchasing">Achats (purchasing)</a></li>
+        </ul>
+      </div>
+      <div class="card">
+        <h2 data-en="Book an appointment">Prendre rendez-vous</h2>
+        <ul class="links">
+          <li><a href="https://calendar.app.google/cCgSvPMe7oP178gT6" target="_blank" rel="noopener" data-en="Mrs Coupat">Mme Coupat</a></li>
+          <li><a href="https://calendar.app.google/PXnnzcXZRRFoc2cM9" target="_blank" rel="noopener" data-en="Mrs Blanc-Tores">Mme Blanc-Tores</a></li>
+          <li><a href="https://calendar.app.google/oQrF72uXXJ6jphVz9" target="_blank" rel="noopener" data-en="Mrs Claire Chartrain">Mme Claire Chartrain</a></li>
+        </ul>
+      </div>
+    </aside>
+  </main>
+
+  <footer><img src="assets/lfi-logo.png" alt="Lycée Français International de Hong Kong — French International School"><span data-en="Mockup — French Stream Secondary">Maquette — French Stream Secondary</span></footer>
+</div>
+
+<script src="app.js"></script>
+<script>
+  (() => {
+    const weeks = [...document.querySelectorAll('.week')];
+    const title = document.getElementById('week-title');
+    const [prev, next] = document.querySelectorAll('.wbtn');
+    let i = 0;
+    const show = () => {
+      const en = document.documentElement.lang === 'en';
+      weeks.forEach((w, k) => w.hidden = k !== i);
+      title.textContent = weeks[i].dataset[en ? 'enLabel' : 'frLabel'];
+      prev.disabled = i === 0;
+      next.disabled = i === weeks.length - 1;
+      prev.setAttribute('aria-label', en ? 'Previous week' : 'Semaine précédente');
+      next.setAttribute('aria-label', en ? 'Next week' : 'Semaine suivante');
+    };
+    [prev, next].forEach(b => b.addEventListener('click', () => { i += +b.dataset.step; show(); }));
+    document.addEventListener('langchange', show);
+    show();
+  })();
+</script>
+</body>
+</html>
