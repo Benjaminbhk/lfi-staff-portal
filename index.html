@@ -34,7 +34,7 @@
     </div>
     <div class="hero">
       <div class="kicker">French Stream · Secondaire</div>
-      <h1 data-en="Hello, have a good week!">Bonjour, bonne semaine&nbsp;!</h1>
+      <h1 id="greeting">Bonjour&nbsp;!</h1>
       <p data-en="Tools, forms and news from the Lycée Français International, all in one place.">Outils, formulaires et actualités du Lycée Français International, réunis au même endroit.</p>
     </div>
   </div>
@@ -178,6 +178,29 @@
 
 <script src="app.js"></script>
 <script>
+  (() => {
+    const GREETINGS = {
+      1: { fr: 'bonne semaine', en: 'have a great week' },
+      2: { fr: 'bonne journée', en: 'have a good day' },
+      3: { fr: 'bon mercredi', en: 'happy Wednesday' },
+      4: { fr: 'bon jeudi', en: 'happy Thursday' },
+      5: { fr: 'bon vendredi et bon week-end', en: 'happy Friday and have a great weekend' },
+      6: { fr: 'bon week-end', en: 'enjoy your weekend' },
+      0: { fr: 'bon week-end', en: 'enjoy your weekend' },
+    };
+    const h1 = document.getElementById('greeting');
+    const greet = () => {
+      const hk = new Date(new Date().toLocaleString('en-US', { timeZone: 'Asia/Hong_Kong' }));
+      const en = document.documentElement.lang === 'en';
+      const evening = hk.getHours() >= 18;
+      const hello = en ? (evening ? 'Good evening' : 'Hello') : (evening ? 'Bonsoir' : 'Bonjour');
+      const wish = GREETINGS[hk.getDay()][en ? 'en' : 'fr'];
+      h1.innerHTML = en ? `${hello}, ${wish}!` : `${hello}, ${wish}&nbsp;!`;
+    };
+    document.addEventListener('langchange', greet);
+    greet();
+  })();
+
   (() => {
     const weeks = [...document.querySelectorAll('.week')];
     const title = document.getElementById('week-title');
