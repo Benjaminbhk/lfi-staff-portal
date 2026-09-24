@@ -104,7 +104,7 @@ function renderDocs() {
 function renderGsuite() {
   document.querySelectorAll('.gsuite').forEach(ul => {
     ul.innerHTML = LINKS.filter(l => l.g === 'google')
-      .map(l => `<li><a href="${esc(l.u)}" target="_blank" rel="noopener">${esc(l.fr)}</a></li>`).join('');
+      .map(l => `<li><a href="${esc(l.u)}" target="_blank" rel="noopener" aria-label="${esc(l.fr)}" data-tip="${esc(l.fr)}"><img src="assets/google/${l.fr.toLowerCase()}.png" alt=""></a></li>`).join('');
   });
 }
 

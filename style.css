@@ -183,12 +183,21 @@ a:focus-visible { outline: 3px solid var(--sky); outline-offset: 2px; border-rad
 .dropdown summary:hover, .dropdown[open] summary { background: rgba(255, 255, 255, .14); opacity: 1; }
 .dropdown ul {
   position: absolute; right: 0; top: calc(100% + 6px); z-index: 20;
-  list-style: none; margin: 0; padding: 6px; min-width: 190px;
-  display: grid; grid-template-columns: 1fr 1fr; gap: 2px;
-  background: var(--surface); color: var(--ink); border-radius: 12px; box-shadow: 0 12px 32px rgba(0, 0, 0, .22);
+  list-style: none; margin: 0; padding: 10px;
+  display: grid; grid-template-columns: repeat(4, 56px); gap: 4px;
+  background: var(--surface); color: var(--ink); border-radius: 14px; box-shadow: 0 12px 32px rgba(0, 0, 0, .22);
 }
-.dropdown ul a { display: block; padding: 7px 10px; border-radius: 8px; text-decoration: none; font-size: .92rem; }
-.dropdown ul a:hover { background: var(--tint); }
+.dropdown ul a { position: relative; display: grid; place-items: center; width: 56px; height: 56px; border-radius: 12px; }
+.dropdown ul a:hover, .dropdown ul a:focus-visible { background: var(--tint); }
+.dropdown ul img { width: 34px; height: 34px; object-fit: contain; }
+.dropdown ul a::after {
+  content: attr(data-tip);
+  position: absolute; left: 50%; top: calc(100% + 2px); transform: translate(-50%, -4px);
+  padding: 3px 9px; border-radius: 6px; white-space: nowrap; font-size: .8rem; font-weight: 600;
+  background: #1f2937; color: #fff; pointer-events: none; z-index: 1;
+  opacity: 0; transition: opacity .12s, transform .12s;
+}
+.dropdown ul a:hover::after, .dropdown ul a:focus-visible::after { opacity: 1; transform: translate(-50%, 0); }
 
 .tools { display: flex; align-items: center; gap: 8px; }
 .search { position: relative; }
